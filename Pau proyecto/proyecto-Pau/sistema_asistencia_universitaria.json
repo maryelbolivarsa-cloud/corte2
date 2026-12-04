@@ -1,0 +1,32 @@
+{
+    "profesores": {
+        "345": {
+            "nombre": "mary",
+            "area": "ciencias"
+        }
+    },
+    "materias": {
+        "2345": {
+            "nombre": "sopa",
+            "profesor": "345"
+        }
+    },
+    "estudiantes": {
+        "1": {
+            "nombre": "p",
+            "carrera": "gastronomia",
+            "materia": "2345"
+        }
+    },
+    "asistencias": {
+        "1": {
+            "asistencias": 0,
+            "inasistencias": 3,
+            "detalles": [
+                "12/01/2026 -Falto",
+                "3/12/2026 -Falto",
+                "3/10/2026 -Falto"
+            ]
+        }
+    }
+}
